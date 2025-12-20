@@ -17,3 +17,6 @@ def get_random_hadith():
             return jsonify({"error": "Could not fetch hadith"}), 500
     except Exception as e:
         return jsonify({"error": str(e)}), 500
+    
+
+    
